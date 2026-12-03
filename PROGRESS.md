@@ -1,7 +1,7 @@
 # Lumvero Ludo – Stand 03.12.2026
 
 Kostenlos, offline, Deutsch, iPhone zuerst. Capacitor 8.6 (iOS), Vanilla-JS, keine weiteren Abhängigkeiten.
-Bundle-ID (vorgesehen): `de.lumvero.ludo`. Kein Upload, kein ASC-Eintrag.
+Bundle-ID: `de.lumvero.ludo`. Im App Store eingereicht (siehe unten).
 
 ## Aufbau
 - `www/js/engine.js` – reine Spiellogik (feste V1-Regeln), Bot-Wahl (Ziel > Schlagen > Fortschritt, stabil).
@@ -34,5 +34,6 @@ Ziel nur exakt; im Zielbereich nicht überspringen; kein Zug → automatisch wei
 - ASO: Recherche `ios-tools/aso/recherche-ludo.json`, Texte `ios-tools/aso/metadata7.json` (de-DE, en-US, en-GB),
   Screenshots `aso/raw7`, Store-Grafiken `aso/store7` (iPhone 6,9" + iPad 13", 30 Stück).
 - Support/Datenschutz: https://andiisharp.github.io/lumvero-apps/ludo-support.html / ludo-datenschutz.html
-- Abschluss nach Anlegen der App in ASC (geht nur im Browser): `ios-tools/aso/ludo-release.ps1 -AppId <id> -Video <mp4> -Submit`
-  plus App-Datenschutz „Keine Daten erfasst“ im Browser.
+- ASC-App-ID 6842373930 („Lumvero Ludo – Offline“, SKU lumvero-ludo-ios), App-Datenschutz „Keine Daten erfasst“ veröffentlicht.
+- 03.12.2026: Version 1.0.0 Build 2 eingereicht → WAITING_FOR_REVIEW, Veröffentlichung automatisch nach Freigabe.
+  Prüfvideo: `qa/demo-video-2/ludo-review.mp4`. Erneut befüllen: `ios-tools/aso/ludo-release.ps1 -AppId 6842373930 [-Video …] [-Submit]`.

@@ -7,3 +7,4 @@ ios/App/App/public/
 *.p8
 *.p12
 .DS_Store
+qa/demo-video*/

@@ -5,7 +5,8 @@ import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-const require = createRequire('C:/Users/Andrej/projekte/test1/boardgames/tools/webkit-test/package.json');
+// Playwright-Ort: Umgebungsvariable PW_PKG (package.json eines Ordners mit playwright) oder dieses Projekt.
+const require = createRequire(process.env.PW_PKG || new URL('../package.json', import.meta.url));
 const { webkit, devices } = require('playwright');
 
 const here = path.dirname(fileURLToPath(import.meta.url));

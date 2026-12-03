@@ -27,6 +27,12 @@ Ziel nur exakt; im Zielbereich nicht überspringen; kein Zug → automatisch wei
 - playpager.com/ludo: nur Cookie-Dialog sichtbar (nicht akzeptiert) → kein Brett gesichtet.
 - Nichts übernommen außer: großer Startknopf, Besetzung vor Start festlegen.
 
-## Offen
-- Kein iOS-Build und kein iPhone-Test erfolgt (Windows; Mac-Bau nur über GitHub Actions, nicht angestoßen).
-- Kein App-Icon/Splash, keine Store-Texte.
+## App Store (Stand 03.12.2026)
+- Repo öffentlich: AndiiSharp/lumvero-ludo-ios (ios.yml = Bau/Simulatortest/Upload, demo-video.yml = Prüfvideo, app=ludo).
+- Bundle-ID de.lumvero.ludo registriert, App-Store-Profil 106d6f00-8f10-44aa-aedf-3d0e56f60319 (new-app-signing.mjs).
+- Icon/Splash: `assets/icon.svg`, `assets/splash.svg` (über prep-ios.ps1 eingebaut, nur Hochformat auf iPhone).
+- ASO: Recherche `ios-tools/aso/recherche-ludo.json`, Texte `ios-tools/aso/metadata7.json` (de-DE, en-US, en-GB),
+  Screenshots `aso/raw7`, Store-Grafiken `aso/store7` (iPhone 6,9" + iPad 13", 30 Stück).
+- Support/Datenschutz: https://andiisharp.github.io/lumvero-apps/ludo-support.html / ludo-datenschutz.html
+- Abschluss nach Anlegen der App in ASC (geht nur im Browser): `ios-tools/aso/ludo-release.ps1 -AppId <id> -Video <mp4> -Submit`
+  plus App-Datenschutz „Keine Daten erfasst“ im Browser.

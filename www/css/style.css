@@ -81,7 +81,8 @@ button:disabled { cursor: default; }
 .last-from { fill: none; stroke: var(--ink); stroke-width: .8; stroke-dasharray: 1 1; opacity: .5; }
 @keyframes spin { to { transform: rotate(360deg); } }
 
-.controls { display: flex; align-items: center; gap: 14px; }
+.controls { display: flex; align-items: center; gap: 14px; margin-top: auto; background: #fff; border-radius: var(--r); padding: 12px; box-shadow: 0 2px 10px rgba(30,34,53,.06); }
+#view-board .board-wrap { margin: auto 0; }
 .dice { width: 84px; height: 84px; flex: none; border-radius: 20px; background: #fff; border: 3px solid var(--line); box-shadow: 0 3px 0 var(--line); display: grid; place-items: center; transition: transform .1s; }
 .dice.ready { border-color: var(--accent); box-shadow: 0 3px 0 var(--accent), 0 0 0 6px rgba(91,75,219,.15); animation: pulse 1.4s ease-in-out infinite; }
 .dice:disabled { opacity: 1; }
@@ -109,4 +110,9 @@ button:disabled { cursor: default; }
 #modal-token { display: grid; place-items: center; }
 .modal-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
 .modal-actions.single { grid-template-columns: 1fr; }
+@media (min-width: 700px) {
+  #app { max-width: 720px; padding-top: calc(env(safe-area-inset-top) + 28px); }
+  .turn .who { font-size: 24px; } .turn .what { font-size: 17px; }
+  .status { font-size: 19px; }
+}
 @media (prefers-reduced-motion: reduce) { .piece, .dice { transition: none; animation: none !important; } .piece.legal .ring { animation: none; } }
